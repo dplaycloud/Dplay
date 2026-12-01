@@ -27,7 +27,7 @@ directory = "public"
     "GDRIVE_TEAM_DRIVE_ID": "",
     "RCLONE_PASS": "",
     "RCLONE_SALT": "",
-    "TMDB_API_KEY": ""
+    "TMDB_API_KEY": "",
 
 # KV criado automaticamente no primeiro deploy (guarda as variáveis de instalação).
 [[kv_namespaces]]
