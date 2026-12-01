@@ -1,4 +1,4 @@
-name = "driveflin"
+name = "dplay"
 main = "src/index.ts"
 compatibility_date = "2024-04-05"
 
