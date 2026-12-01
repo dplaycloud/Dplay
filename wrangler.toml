@@ -19,15 +19,14 @@ directory = "public"
 # o DriveFlin continua usando o que está salvo no KV. Para trocar um valor,
 # basta preencher o campo de novo. Não remova este bloco.
 # ─────────────────────────────────────────────────────────────────────────────
-
-"vars" 
-    "GDRIVE_CLIENT_ID": "776994450082-eki5mba9k6l74lhibpaqk3v479dg81e2.apps.googleusercontent.com",
-    "GDRIVE_CLIENT_SECRET": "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",
-    "GDRIVE_REFRESH_TOKEN": "1//0h3NPYnDGcFUhCgYIARAAGBESSQF-L9IrX8DIJbf0q3asWRQCU9tD7qVsDvdOr3DwmXQC2Sb6HIXk0lwwJul9PU1hW0Q5nKbwwmuUTfX8z5a5Ahye5sMZIWfThg4",
-    "GDRIVE_TEAM_DRIVE_ID": "",
-    "RCLONE_PASS": "",
-    "RCLONE_SALT": "",
-    "TMDB_API_KEY": "",
+[vars]
+GDRIVE_CLIENT_ID     = ""
+GDRIVE_CLIENT_SECRET = ""
+GDRIVE_REFRESH_TOKEN = ""
+GDRIVE_TEAM_DRIVE_ID = ""
+TMDB_API_KEY         = ""
+RCLONE_PASS          = ""
+RCLONE_SALT          = ""
 
 # KV criado automaticamente no primeiro deploy (guarda as variáveis de instalação).
 [[kv_namespaces]]
